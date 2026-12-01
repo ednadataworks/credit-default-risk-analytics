@@ -1,4 +1,4 @@
-# 💳 Credit Default Risk Analytics
+# Credit Default Risk Analytics
 
 ### Customer Segmentation · Machine Learning · Business Decision Support
 
